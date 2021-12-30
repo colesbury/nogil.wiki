@@ -1,3 +1,21 @@
+## Building modified pip package
+
+Build the pip wheel. It can be built with CPython or nogil Python.
+
+```
+git clone https://github.com/colesbury/pip.git -b 21.3.1-nogil
+cd pip
+pip wheel .
+```
+
+Copy the wheel to nogil Python:
+
+```
+cp pip-21.3.1-py3-none-any.whl ../nogil/Lib/ensurepip/_bundled/
+```
+
+Edit `_PIP_VERSION` in `Lib/ensurepip/__init__.py`
+
 ## Building the Docker images
 
 These are notes on how to build the Docker images.
