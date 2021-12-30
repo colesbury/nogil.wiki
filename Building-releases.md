@@ -40,3 +40,19 @@ docker build -t "colesbury/python-nogil-cuda" --build-arg commit=$commit docker/
 docker tag "colesbury/python-nogil-cuda" "colesbury/python-nogil-cuda:$today"
 docker push colesbury/python-nogil-cuda
 ```
+
+## Build manylinux2014_x86_64 image (for pip packages)
+
+```
+https://github.com/colesbury/manylinux -b nogil
+cd manylinux
+PLATFORM=$(uname -m) POLICY=manylinux2014 PYTHON_VERSION=3.9.9 COMMIT_SHA=$commit ./build.sh
+```
+
+Tag and push
+
+```
+docker tag nogil/manylinux2014_x86_64:$commit nogil/manylinux2014_x86_64:latest
+docker push nogil/manylinux2014_x86_64:$commit
+docker push nogil/manylinux2014_x86_64:latest
+```
