@@ -1,0 +1,51 @@
+```
+git clone https://github.com/colesbury/nogil-install.git
+cd nogil-install/pip
+```
+
+Build first sets of packages:
+
+```
+./cython.sh
+./cffi.sh
+./pybind11.sh
+```
+
+Build NumPy (requires cython):
+
+```
+./numpy.sh
+```
+
+Build more pacakges:
+
+```
+./blis.sh
+./cffi.sh
+./cymem.sh
+./h5py.sh
+./jax.sh
+./llvmlite.sh
+./lxml.sh
+./markupsafe.sh
+./opencv-python-headless.sh
+./opencv-python.sh
+./orjson.sh
+./pglast.sh
+./pillow.sh
+./protobuf.sh
+./psycopg2-binary.sh
+./pydantic.sh
+./scipy.sh
+./spacy.sh
+./thinc.sh
+```
+
+Build matplotlib (requires Pillow and NumPy)
+
+```
+./matplotlib.sh
+```
+
+
+
