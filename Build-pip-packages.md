@@ -37,7 +37,6 @@ Build more pacakges:
 ./psycopg2-binary.sh
 ./pydantic.sh
 ./scipy.sh
-./spacy.sh
 ./thinc.sh
 ```
 
@@ -47,5 +46,8 @@ Build matplotlib (requires Pillow and NumPy)
 ./matplotlib.sh
 ```
 
+Build spacy (depends on thinc, markuplib, and blis)
 
-
+```
+./spacy.sh
+```
