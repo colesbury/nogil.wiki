@@ -43,6 +43,8 @@ docker push colesbury/python-nogil-cuda
 
 ## Build manylinux2014_x86_64 image (for pip packages)
 
+Needs [docker-buildx](https://docs.docker.com/buildx/working-with-buildx/)
+
 ```
 git clone https://github.com/colesbury/manylinux -b nogil
 cd manylinux
