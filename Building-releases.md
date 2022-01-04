@@ -44,7 +44,7 @@ docker push colesbury/python-nogil-cuda
 ## Build manylinux2014_x86_64 image (for pip packages)
 
 ```
-https://github.com/colesbury/manylinux -b nogil
+git clone https://github.com/colesbury/manylinux -b nogil
 cd manylinux
 PLATFORM=$(uname -m) POLICY=manylinux2014 PYTHON_VERSION=3.9.9 COMMIT_SHA=$commit ./build.sh
 ```
