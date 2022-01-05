@@ -6,7 +6,7 @@ Status for C API extensions with nogil-3.9 branch (work-in-progress).
 | cymem         | OK            |
 | cython        | OK            |
 | h5py          | OK            |
-| jax           | TODO          |
+| jax           | OK            |
 | kiwisolver    | OK            |
 | llvmlite      | OK            |
 | lxml          | OK            |
