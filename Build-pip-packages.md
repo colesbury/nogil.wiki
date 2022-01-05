@@ -54,11 +54,10 @@ Build spacy (depends on thinc, markuplib, and blis)
 
 ## Build PyTorch
 
-First build the `nogil/pytorch` Docker image which combines the `nogil/manylinux2014_x86_64` with the `pytorch/manylinux-cuda110` image. Then run the `pytorch.sh` and `torchvision.sh` scripts.
+First build the Docker images which combines the `nogil/manylinux2014_x86_64` with the `pytorch/manylinux-cuda110` image. Then run the `pytorch.sh` and `torchvision.sh` scripts.
 
 ```
-cd nogil-install/pip/pytorch
-docker build -t "nogil/pytorch" .
+./build_docker.sh
 ./pytorch.sh
 ./torchvision.sh
 ```
