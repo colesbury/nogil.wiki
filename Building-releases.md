@@ -28,17 +28,17 @@ commit=$(git rev-parse HEAD)
 Build Python image
 
 ```
-docker build -t "colesbury/python-nogil" --build-arg commit=$commit docker/
-docker tag "colesbury/python-nogil" "colesbury/python-nogil:$today"
-docker push colesbury/python-nogil
+docker build -t "nogil/python" --build-arg commit=$commit docker/
+docker tag "nogil/python" "nogil/python:$today"
+docker push nogil/python
 ```
 
 Build Python+CUDA image
 
 ```
-docker build -t "colesbury/python-nogil-cuda" --build-arg commit=$commit docker/cuda/
-docker tag "colesbury/python-nogil-cuda" "colesbury/python-nogil-cuda:$today"
-docker push colesbury/python-nogil-cuda
+docker build -t "nogil/python-cuda" --build-arg commit=$commit docker/cuda/
+docker tag "nogil/python-cuda" "nogil/python-cuda:$today"
+docker push nogil/python-cuda
 ```
 
 ## Build manylinux2014_x86_64 image (for pip packages)
