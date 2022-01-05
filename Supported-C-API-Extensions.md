@@ -23,9 +23,9 @@ Status for C API extensions with nogil-3.9 branch (work-in-progress).
 | pyarrow       | Not working   |
 | pybind11      | OK            |
 | pydantic      | OK            |
-| pytorch       | TODO          |
+| pytorch       | OK            |
 | scikit-learn  | OK            |
 | scipy         | OK            |
 | spacy         | OK            |
 | thinc         | OK            |
-| torchvision   | TODO          |
+| torchvision   | OK            |
