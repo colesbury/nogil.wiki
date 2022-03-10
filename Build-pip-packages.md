@@ -20,6 +20,8 @@ Build NumPy (requires cython):
 Build more pacakges:
 
 ```
+./awkward.sh
+./boost-histogram.sh
 ./blis.sh
 ./cffi.sh
 ./cymem.sh
