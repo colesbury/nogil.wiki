@@ -64,3 +64,13 @@ First build the Docker images which combines the `nogil/manylinux2014_x86_64` wi
 ./torchvision.sh
 ```
 
+## Notes
+
+Some projects use versioneer to compute versions from git tags. Make sure to tag the `nogil` fork as if it were the original version. For example, with NumPy 1.22.3:
+
+```
+git co -b v1.22.3-nogil
+git tag -d v1.22.3
+git tag v1.22.3
+git push fork v1.22.3 --force
+```
