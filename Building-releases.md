@@ -48,7 +48,7 @@ Needs [docker-buildx](https://docs.docker.com/buildx/working-with-buildx/)
 ```
 git clone https://github.com/colesbury/manylinux -b nogil
 cd manylinux
-PLATFORM=$(uname -m) POLICY=manylinux2014 PYTHON_VERSION=3.9.9 COMMIT_SHA=$commit ./build.sh
+PLATFORM=$(uname -m) POLICY=manylinux2014 PYTHON_VERSION=3.9.10 COMMIT_SHA=$commit ./build.sh
 ```
 
 Tag and push
