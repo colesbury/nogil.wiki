@@ -4,7 +4,7 @@
 * Remove default values from `code.co_freevars`
 * Fixed behavior of `function.__kwdefaults__` when modified
 * Make `list(dict.values())` lock the underlying `dict`
-* Support types.FunctionType(...) with closure and default arguments
+* Support `types.FunctionType(...)` with closure passed as an argument
 
 ### Release "B" based on Python 3.9.9 (Jan 2022)
 * Rebased changes on top of 3.9.9 and refactored changes into logical commits
