@@ -7,7 +7,7 @@ Some extensions require changes to correctly work with nogil Python. The link to
 | Extension     | Status        | Versions           | Fork   |
 | ------------- | ------------- | ------------------ | ------ |
 | cffi          | OK            |                    | [cffi](https://github.com/colesbury/cffi/tree/v1.14.6-nogil)     |
-| cryptography  | Not working   | 36.0.2             |        |
+| cryptography  | OK.           | 36.0.2             | [cryptography](https://github.com/colesbury/cryptography/tree/36.0.2-nogil)       |
 | cymem         | OK            |                    |        |
 | cython        | OK            | 0.29.26            | [cython](https://github.com/colesbury/cython/tree/0.29.26-nogil) |
 | h5py          | OK            |                    |        |
