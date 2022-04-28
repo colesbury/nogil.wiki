@@ -1,4 +1,4 @@
-### Release "C" based on Python 3.9.10 (April 2022 -- NOT YET RELEASED)
+### Release "C" based on Python 3.9.10 (April 2022)
 * Rebased changes on top of 3.9.10
 * Fixed compile issues on Apple's M1 cpus
 * Remove default values from `code.co_freevars`
