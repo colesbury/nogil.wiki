@@ -1,5 +1,3 @@
-### Install pyenv on Linux:
-
 Install [pyenv](https://github.com/pyenv/pyenv) and restart the current shell:
 
 ```bash
