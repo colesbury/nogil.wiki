@@ -30,6 +30,7 @@ Build Python image
 ```
 docker build -t "nogil/python" --build-arg commit=$commit docker/
 docker tag "nogil/python" "nogil/python:$today"
+docker push "nogil/python:$today"
 docker push nogil/python
 ```
 
@@ -38,6 +39,7 @@ Build Python+CUDA image
 ```
 docker build -t "nogil/python-cuda" --build-arg commit=$commit docker/cuda/
 docker tag "nogil/python-cuda" "nogil/python-cuda:$today"
+docker push "nogil/python-cuda:$today"
 docker push nogil/python-cuda
 ```
 
