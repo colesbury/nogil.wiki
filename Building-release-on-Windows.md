@@ -9,22 +9,17 @@ and Features | Turn Windows Features on or off) and ensure that the entry
 ```
 
 
-* Create a fake NEWS entry in Misc (for some reason blurb fails on Windows for me)
+* Create a fake NEWS entry in Misc (blub fails because README doesn't match the expected regex)
 ```
 echo "NEWS" > Misc/NEWS
 ```
 
-* Build python locally
-
-```
-
-```
 
 * Build installer
 
 ```
 cd Tools/MSI
-./build.bat -x64 --pack
+./buildnogil.bat -x64 --skip-pgo
 ```
 
 Installer is in:
