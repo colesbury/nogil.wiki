@@ -19,7 +19,7 @@ echo "NEWS" > Misc/NEWS
 
 ```
 cd Tools/MSI
-./buildnogil.bat -x64 --skip-pgo
+./buildnogil.bat -x64
 ```
 
 Installer is in:
