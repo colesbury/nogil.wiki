@@ -1,3 +1,9 @@
+## Prerequisites
+
+You will need `curl`, `git`, and a number of other packages installed first. See [pyenv's suggested build environemnt](https://github.com/pyenv/pyenv/wiki#suggested-build-environment) for instructions on how to install prerequisite packages for your Linux distribution.
+
+## Installation
+
 Install [pyenv](https://github.com/pyenv/pyenv) and restart the current shell:
 
 ```bash
