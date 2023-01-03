@@ -1,7 +1,6 @@
-The table below lists C API extensions with pre-built pip wheels that are compatible with "nogil" Python. Linux and Windows wheels are for x8-64. MacOS wheels support both x86-64 (Intel) and ARM.
+The table below lists C API extensions with pre-built pip wheels that are compatible with "nogil" Python. Linux and Windows wheels are for x86-64. MacOS wheels support both x86-64 (Intel) and ARM.
 
 Note that even the "supported" extensions are not well tested. Please file GitHub issue if you run into any problems.
-
 
 | Extension       | Linux   | macOS | Windows |
 | -------------   | ------- | ----- | ------- |
@@ -36,6 +35,8 @@ Note that even the "supported" extensions are not well tested. Please file GitHu
  
 
 ## Notes
+
+Wheels are primarily built using the GitHub actions workflows at https://github.com/colesbury/nogil-wheels.
 
 ### Jax
 Seems to work, but I'm not sure about using Jax from multiple threads. Need someone with Jax expertise.
