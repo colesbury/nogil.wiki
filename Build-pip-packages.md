@@ -1,3 +1,5 @@
+I am in the process of moving the build scripts to GitHub actions at https://github.com/colesbury/nogil-wheels. The instructions below are for the previous build scripts, some of which are still in use.
+
 ```
 git clone https://github.com/colesbury/nogil-install.git
 cd nogil-install/pip
