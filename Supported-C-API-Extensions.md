@@ -26,7 +26,7 @@ Note that even the "supported" extensions are not well tested. Please file GitHu
 | psycopg2-binary | ✅     |        |         |
 | pybind11        | ✅     | ✅     | ✅     |
 | pydantic        | ✅     | ✅     | ✅     |
-| pytorch         | ✅     |        |         |
+| pytorch         | ✅     | ✅     |         |
 | scikit-learn    | ✅     | ✅     |         |
 | scipy           | ✅     | ✅     |         |
 | spacy           | ✅     |        |         |
