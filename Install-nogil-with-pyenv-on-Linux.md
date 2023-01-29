@@ -20,13 +20,13 @@ pyenv update
 Now you can install the "nogil" version of Python:
 
 ```bash
-pyenv install nogil-3.9.10
+pyenv install nogil-3.9.10-1
 ```
 
 To use the "nogil" version as your default version run:
 
 ```bash
-pyenv global nogil-3.9.10
+pyenv global nogil-3.9.10-1
 ```
 
 Now you can just run "python":
