@@ -33,6 +33,12 @@ Note that even the "supported" extensions are not well tested. Please file GitHu
 | thinc           | ✅     |        |         |
 | torchvision     | ✅     |        |         |
  
+Unsupported extensions
+
+- Aspose.Email-for-Python-via-NET (closed source, incompatible native binaries)
+- Numba (incompatible byte code changes)
+
+
 
 ## Notes
 
